@@ -2,12 +2,12 @@
 
 A simple demo project.
 
-## Feautres
+## Features
 
-- Fast and lightwieght
+- Fast and lightweight
 - Easy to use
-- Cross-platform suport
+- Cross-platform support
 
-## Getting Startd
+## Getting Started
 
 Clone the repo and open `index.html` in your browser.
